@@ -14,3 +14,5 @@ print("Task 3 (1 mark): Push the workflow file. Show the run with a green tick o
 print("Task 4 (1 mark): Change your code, add your name, push. A new run must start by itself. Show both runs.")
 print("Task 5 (1 mark): Create a branch named test and push a change. There must be NO new run.")
 
+print("\nLet's test our Assignment file!")
+print("Testing changes on the test branch to see if the workflow triggers.")
